@@ -1,0 +1,1 @@
+# et710-20251027-ng-skillfair
